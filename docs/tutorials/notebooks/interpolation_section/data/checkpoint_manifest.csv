@@ -1,0 +1,16 @@
+interval_days,seed,reflow_round,cumulative_epochs,member,bytes,sha256
+0.5,17,20,60,subdiff0.5/Navigo_17/train/checkpoint-20.pth,396192243,2d912936506a274f5f170b9f9fac6c7f156941ddb074fcc6e7fc15c8e0b22c8b
+0.5,42,20,60,subdiff0.5/Navigo_42/train/checkpoint-20.pth,396192243,918b05acbb6ff7b78c1fd7e29ed23b199eafbcd368be6a08e90b4f169122c5d8
+0.5,50,20,60,subdiff0.5/Navigo_50/train/checkpoint-20.pth,396192243,5a0208dabdddfb8d5963bf1c2fe2f083ab25f64ba6ea6cf5b2f5377d9300ac9d
+0.5,63,20,60,subdiff0.5/Navigo_63/train/checkpoint-20.pth,396192243,50b912d1e0236df870fd9b29349ca33dbdf85926e4355188f30f66adbdfc0b0d
+0.5,123,20,60,subdiff0.5/Navigo_123/train/checkpoint-20.pth,396192243,d0f2bb485893da8cd8c0d5c5058a8dcdb5498ae1e43c9aa25230204166542f2e
+1,17,20,60,subdiff1/Navigo_17/train/checkpoint-20.pth,396192243,9de771a6c897a9ba35e2c240c585ec0149b58111ea219359c87a31338cb3a88b
+1,42,20,60,subdiff1/Navigo_42/train/checkpoint-20.pth,396192243,bfca3c539ea5f888c05f3ae8a8f7f12da577eb1492ce8bd44a4b5385080ff994
+1,50,20,60,subdiff1/Navigo_50/train/checkpoint-20.pth,396192243,04cd71da641fdc0ce6db69e07335f8a3cfb4aad99cfcdd3a6acbe0ebb5258df3
+1,63,20,60,subdiff1/Navigo_63/train/checkpoint-20.pth,396192243,5598b6671bec48f10f1db6f6be61a4267ae9f641144d3c33499c9615ef143c1d
+1,123,20,60,subdiff1/Navigo_123/train/checkpoint-20.pth,396192243,cf4f31bfe2bab3e215be148204ee3a542af34dfd52c02e6f182138f5e359042c
+2,17,20,60,subdiff2/Navigo_17/train/checkpoint-20.pth,396192243,38fc25bc4a8d55ccdbb6b0e77338296201486fe5705c175a6a34aa9f5a2df2ab
+2,42,20,60,subdiff2/Navigo_42/train/checkpoint-20.pth,396192243,09ce9f5416497c0f553cfd0f34801fe145d915b938b3e29049faee5321907715
+2,50,20,60,subdiff2/Navigo_50/train/checkpoint-20.pth,396192243,8af6df18df68d34edfddc8c10dec0b543f02412fca4e7c7231842460b0781c81
+2,63,20,60,subdiff2/Navigo_63/train/checkpoint-20.pth,396192243,47863dc819573c7cd018c26bd3996135551a9893e355ad316c21e853478e857c
+2,123,20,60,subdiff2/Navigo_123/train/checkpoint-20.pth,396192243,ef02873229daa630f072178bf03c7919380a3002b9634c5f06c66d98afe42a23
